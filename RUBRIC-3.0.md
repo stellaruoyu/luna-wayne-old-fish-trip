@@ -6,11 +6,13 @@ to be clean, and Wayne has to have an eyepatch.
 Updated to Rubric 3.0 on 2026-11-25 evening, from an outside review Stella
 shared. She agreed with the review's other points, but NOT with Wayne
 being a grumpy person — Wayne is NOT grumpy, see R8.
+Updated on 2026-11-29 at Stella's request: video prompts must include the
+exact dialogue, speaker, and timing so the video maker does not have to guess.
 Use this rubric to score every design, photo, video, and guide page in the
 Luna, Wayne and Old Fish trip project, so designs can be compared fairly.
 Every design scored must also name **one honest weakness**.
 
-The extra rules below (R1–R9) are pass/fail for every design, whichever
+The extra rules below (R1–R10) are pass/fail for every design, whichever
 option you pick.
 
 ## Extra rules — must pass every time
@@ -57,6 +59,10 @@ option you pick.
   Wayne's mouth moves; when Old Fish speaks, only Old Fish moves. The
   others do not move their mouths. The picture must frame the speaker
   so the others' mouths are not moving on screen.
+- **R10. Write the exact dialogue:** every video prompt or storyboard for
+  a video must list the exact words, who says each line, and when it is
+  spoken. The video maker must not guess, invent, or change dialogue. If
+  a scene is meant to be silent, say clearly that it has no dialogue.
 
 ---
 
@@ -86,6 +92,7 @@ Check each design against every row. ✅ = yes, ❌ = no.
 | Wayne has one eyepatch, yellow eye, in EVERY panel including Day 5 (R1, R2) | Yes | | |
 | Voices are clean — clear, not glitchy or weird (R6) | Yes | | |
 | One fixed voice per character, never changes (R9) | Yes | | |
+| Exact words, speaker, and timing are written down (R10) | Yes | | |
 | Old Fish is a cute fish in his bowl (R3) | Yes | | |
 | Luna and Wayne are in the same style (R4) | Yes | | |
 | Works on a phone screen | Yes | | |

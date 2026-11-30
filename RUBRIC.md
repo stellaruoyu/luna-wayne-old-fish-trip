@@ -14,7 +14,7 @@ Use this rubric to score every design, photo, video, and guide page in the
 Luna, Wayne and Old Fish trip project, so designs can be compared fairly.
 Every design scored must also name **one honest weakness**.
 
-The extra rules below (R1–R17) are pass/fail for every design, whichever
+The extra rules below (R1–R18) are pass/fail for every design, whichever
 option you pick.
 
 ## Extra rules — must pass every time
@@ -106,6 +106,11 @@ option you pick.
   and Wayne stay completely still. When Wayne speaks, Luna and Fish
   stay completely still. The only person who moves is the person
   speaking.
+- **R18. Write the exact dialogue:** every video prompt or storyboard for
+  a video must list the exact words, who says each line, and when it is
+  spoken. The video maker must not guess, invent, or change dialogue. If
+  a scene is meant to be silent, say clearly that it has no dialogue.
+  This carries forward the dialogue requirement added to Rubric 3.0.
 
 ---
 

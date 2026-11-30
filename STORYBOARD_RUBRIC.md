@@ -1,6 +1,6 @@
 # Storyboard Page Rubric (Supplement to the Project Rubric)
 
-Use this small add-on to review this storyboard page. It works alongside the project's chosen Option B and rules R1–R17 in `RUBRIC.md`; it does not replace them.
+Use this small add-on to review this storyboard page. It works alongside the project's chosen Option B and rules R1–R18 in `RUBRIC.md`; it does not replace them.
 
 ## Review options
 
@@ -23,7 +23,8 @@ Explain any score below 2 in plain words. Only score the criteria that fit the p
 | Criterion | What success looks like |
 |---|---|
 | Matches the request | The page is a still storyboard only, with helpful details inspired by the example page. It does not claim to be a video. |
-| Scene details | The place, shot, timing, action, and audio are stated clearly; unknown real-world details are labeled as unknown. |
+| Scene details | The place, shot, timing, and action are stated clearly; unknown real-world details are labeled as unknown. |
+| Exact dialogue | The exact words, speaker, and timing are written down for every line, or the page clearly says the scene is silent by design. The video maker never has to guess. |
 | Prompt usefulness | The exact image-generation prompt is included so the picture can be understood or recreated later. |
 | Character and story continuity | The characters follow the project's character rules, and important visual details match the supplied reference as closely as the generated picture allows. |
 | Honest limits | The page says what is a planning idea, what is fictional, and what the still image cannot prove about a finished video or real location. |
