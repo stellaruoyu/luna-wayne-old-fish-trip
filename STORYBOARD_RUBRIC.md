@@ -1,0 +1,35 @@
+# Storyboard Page Rubric (Supplement to the Project Rubric)
+
+Use this small add-on to review this storyboard page. It works alongside the project's chosen Option B and rules R1–R17 in `RUBRIC.md`; it does not replace them.
+
+## Review options
+
+Before using this rubric to approve the design, choose one:
+
+1. **Quick review:** Confirm that the criteria generally make sense.
+2. **Guided review:** Go through each criterion together and change wording or importance. Use this by default if no option is chosen.
+3. **Detailed review:** Review the criteria, scores, priorities, examples, and edge cases.
+
+## Scoring
+
+Give each criterion 0, 1, or 2 points:
+
+- **0 — Missing:** The page does not include this, or it is confusing.
+- **1 — Partly there:** It is included, but needs a fix or clearer explanation.
+- **2 — Works well:** It is clear, useful, and does what it should.
+
+Explain any score below 2 in plain words. Only score the criteria that fit the page.
+
+| Criterion | What success looks like |
+|---|---|
+| Matches the request | The page is a still storyboard only, with helpful details inspired by the example page. It does not claim to be a video. |
+| Scene details | The place, shot, timing, action, and audio are stated clearly; unknown real-world details are labeled as unknown. |
+| Prompt usefulness | The exact image-generation prompt is included so the picture can be understood or recreated later. |
+| Character and story continuity | The characters follow the project's character rules, and important visual details match the supplied reference as closely as the generated picture allows. |
+| Honest limits | The page says what is a planning idea, what is fictional, and what the still image cannot prove about a finished video or real location. |
+| Easy to understand | A teenager who is new to coding and filmmaking can follow the headings, table, and explanations. |
+| Easy to maintain | The image and page use clear filenames and relative links that continue to work when copied into the project. |
+
+## Review note
+
+Do not treat a picture as proof of real travel details or as a finished animation. Mention visible mismatches so they can be fixed in a later revision.
