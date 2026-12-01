@@ -34,3 +34,7 @@ Explain any score below 2 in plain words. Only score the criteria that fit the p
 ## Review note
 
 Do not treat a picture as proof of real travel details or as a finished animation. Mention visible mismatches so they can be fixed in a later revision.
+
+## Review history
+
+- **2026-11-30 — Quick review:** Stella approved the criteria, including the exact-dialogue check.

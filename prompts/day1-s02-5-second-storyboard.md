@@ -62,6 +62,6 @@ The first storyboard sheet was the input image for this edit. This is the prompt
 
 **Honest weakness:** The generator slightly redraws small character details between panels. This sheet is useful for planning the shot, but it is not frame-accurate animation.
 
-**Storyboard add-on rubric:** Provisional 16/16 — all eight current checks appear to score 2/2, including the exact dialogue, speaker, and timing. Stella still needs to review the new rubric check. Character consistency is judged against the reference as closely as the generator allows; small redraw differences are named above.
+**Storyboard add-on rubric:** 16/16 — all eight checks score 2/2, including the exact dialogue, speaker, and timing. Stella approved the rubric checks in a Quick review on 2026-11-30. Character consistency is judged against the reference as closely as the generator allows; small redraw differences are named above.
 
 **Chosen Option B check (relevant rows from R1–R18):** Wayne's single eyepatch and golden eye (R1–R2) — pass; Old Fish in his bowl (R3) — pass; shared storybook style and Luna's hanging ears (R4) — pass; only Wayne's mouth changes while Luna and Fish stay still (R17) — pass in the three planned pictures; exact dialogue, speaker, and timing (R18) — pass in these planning notes. Whole-trip rows and finished-video checks are not tested by this single-scene still.
