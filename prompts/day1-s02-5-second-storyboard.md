@@ -2,7 +2,7 @@
 
 **Status:** Storyboard only. This is a still planning sheet made with Codex. It is not a video.
 
-**Made with:** Codex built-in image generation, using the reference picture attached in chat. Dreamina was not used.
+**Made with:** Codex built-in image generation. The first sheet used the reference picture attached in chat; this Wayne-speaking version was made by editing that storyboard sheet. Dreamina was not used.
 
 ## Scene details
 
@@ -10,11 +10,15 @@
 |---|---|
 | Day | Day 1 — Phoenix → Monument Valley → Moab |
 | Place | Inside a stopped car overlooking Monument Valley. The exact viewpoint is not identified in the picture. |
-| Story moment | A quiet pause to look at the red-rock scenery before continuing the Day 1 trip toward Moab. This is a story description, not a record of a real trip. |
+| Story moment | Wayne answers Luna's joke from the Day 1 script while they look at the red-rock scenery. This is a story description, not a record of a real trip. |
 | Shot / move | Locked, wide view across the car interior; the camera stays still. |
 | Length planned | 5 seconds |
-| Action | Luna looks out at the scenery and starts to speak. Wayne holds Old Fish's bowl. Wayne and Old Fish stay still. |
-| Audio | None in this storyboard. It does not include dialogue, narration, or music. |
+| Action | Wayne says his line while holding Old Fish's bowl. Only Wayne's lower mouth changes; Luna and Old Fish keep their mouths closed. |
+| Audio | Wayne (Miles), 0.0–4.8 seconds: “I was not asleep. I was resting my one good eye.” Luna and Old Fish have no lines in this shot. No narrator or music is planned. |
+
+## Spoken dialogue for the video maker
+
+**Wayne (Miles), 0.0–4.8 seconds:** “I was not asleep. I was resting my one good eye.” This is Wayne's existing Day 1 script line. Luna and Old Fish are silent. Only Wayne's mouth moves while he speaks; Luna's and Old Fish's mouths stay closed. Keep the spoken words in these production notes; the still storyboard picture itself does not draw speech bubbles or text.
 
 ## Storyboard
 
@@ -22,9 +26,9 @@
 
 | Time | Picture beat |
 |---|---|
-| 0.0s | Luna has a small, closed smile. |
-| 2.5s | Luna's lower mouth is slightly open, as if beginning to speak. |
-| 5.0s | Luna returns to a small, relaxed smile. |
+| 0.0s | Wayne's mouth is closed just before he starts. Luna's mouth is closed. |
+| 2.5s | Wayne's lower mouth is slightly open mid-line. Luna's mouth stays closed. |
+| 5.0s | Wayne's mouth is closed after finishing. Luna's mouth stays closed. |
 
 This sheet shows three planned key moments. It does not show the in-between frames or prove that the final video will move exactly this way.
 
@@ -34,11 +38,11 @@ This sheet shows three planned key moments. It does not show the in-between fram
 - [Storyboard page rubric](../STORYBOARD_RUBRIC.md) — the extra checks for this one-scene still board.
 - [Christmas trip guide](../luna-wayne-old-fish-trip-V3.md) — the broader trip story and route.
 
-## Prompt used to make the storyboard picture
+## Prompt used to edit the storyboard picture
 
-The attached car-scene image was used as the reference. This is the prompt used with Codex image generation:
+The first storyboard sheet was the input image for this edit. This is the prompt used with Codex image generation:
 
-> Create ONE static storyboard contact sheet, not a video, using the attached image as the exact source frame. Show three equally sized, wide storyboard panels in a clean horizontal row, with small clear labels at the top: “0.0s”, “2.5s”, and “5.0s”. All three panels depict the same car interior and Monument Valley composition from the reference, keeping Luna at the left window, Wayne on the right, and Old Fish in his bowl in the foreground. Preserve their established designs and exact details: Luna's pale silver-grey fur, hanging ears with the strawberry-red phoenix pattern, dark teardrop pendant and open eyes; Wayne's white fur, one brown eyepatch over the image-left eye, bright golden open eye, red scarf and gold swirl; Old Fish as the small round pale silver-blue robot fish with two large dark eyes and exactly one tiny brass gear, inside the clear bowl. Make the only visual change across the three panels a tiny, subtle change in Luna's lower mouth: 0.0s closed small smile; 2.5s slightly open as if beginning to speak; 5.0s back to a small relaxed smile. Wayne and Old Fish remain still with their mouths closed in every panel. Keep the camera, lighting, car, and desert unchanged. Match the same warm watercolor storybook illustration style. Make the three time labels easy to read and spell exactly as shown. No speech bubbles, dialogue, extra captions, new objects, extra characters, watermark, or video controls.
+> Edit the storyboard contact sheet shown. Preserve its three-panel horizontal layout, clean black borders, labels “0.0s”, “2.5s”, “5.0s”, the same warm watercolor storybook illustration, exact car and Monument Valley view, and the same three characters. This is a still planning sheet for a five-second video. The exact spoken line is Wayne saying: “I was not asleep. I was resting my one good eye.” Wayne is the white cat on the right with one brown eyepatch and one golden eye, holding Old Fish’s bowl. Change only the small lower-mouth expressions across the three panels to show Wayne speaking: at 0.0s Wayne’s mouth is closed just before he begins; at 2.5s Wayne’s mouth is slightly open mid-line; at 5.0s Wayne’s mouth is closed after finishing. Luna, the grey bunny at the left window, keeps her mouth closed in all three panels. Old Fish’s mouth stays unchanged and closed in every panel. No other character, pose, scenery, object, color, lighting, camera, or composition changes. Keep the exact same visible details and panel framing as the input. Do not add speech bubbles, dialogue text, extra captions, new objects, extra characters, watermark, or video controls. Do not create a video.
 
 ## Continuity checks
 
@@ -46,7 +50,7 @@ The attached car-scene image was used as the reference. This is the prompt used 
 - Old Fish is a fish in a bowl, with one tiny brass gear.
 - Luna's ears hang down and retain the red pattern; her eyes remain open.
 - The three frames keep the same car view and watercolor storybook style.
-- The picture shows no spoken words or audio; the mouth movement is only a storyboard idea.
+- Wayne's mouth changes in the speaking panel; Luna's and Old Fish's mouths stay closed. The still is a plan, not proof of final lip-sync or audio.
 
 ## Real place and story notes
 
@@ -58,6 +62,6 @@ The attached car-scene image was used as the reference. This is the prompt used 
 
 **Honest weakness:** The generator slightly redraws small character details between panels. This sheet is useful for planning the shot, but it is not frame-accurate animation.
 
-**Storyboard add-on rubric:** 14/14 — all seven reviewed checks score 2/2. The prompt, scene details, scope, links, and limits are recorded in this page. Character consistency is judged against the reference as closely as the generator allows; small redraw differences are named above.
+**Storyboard add-on rubric:** Provisional 16/16 — all eight current checks appear to score 2/2, including the exact dialogue, speaker, and timing. Stella still needs to review the new rubric check. Character consistency is judged against the reference as closely as the generator allows; small redraw differences are named above.
 
-**Chosen Option B check (relevant rows from R1–R17):** Wayne's single eyepatch and golden eye (R1–R2) — pass; Old Fish in his bowl (R3) — pass; shared storybook style and Luna's hanging ears (R4) — pass; only Luna's mouth changes while Wayne and Fish stay still (R17) — pass in the three planned pictures. Whole-trip rows and finished-video checks are not tested by this single-scene still.
+**Chosen Option B check (relevant rows from R1–R18):** Wayne's single eyepatch and golden eye (R1–R2) — pass; Old Fish in his bowl (R3) — pass; shared storybook style and Luna's hanging ears (R4) — pass; only Wayne's mouth changes while Luna and Fish stay still (R17) — pass in the three planned pictures; exact dialogue, speaker, and timing (R18) — pass in these planning notes. Whole-trip rows and finished-video checks are not tested by this single-scene still.
