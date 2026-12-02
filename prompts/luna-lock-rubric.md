@@ -75,3 +75,15 @@ Put this at the start of every video prompt, before any other instruction:
 > Do not touch a single bit of Luna from the Prompt 5 picture. Copy her exactly, pixel for pixel, in every frame. Only her lower mouth may move, in place, while she talks. If a requested movement would change Luna, do not do that movement.
 >
 > BLINK RULE — Luna MAY blink and MAY turn her head to face Wayne while he speaks. After any blink, her eyes must come back EXACTLY as in the Prompt 5 picture: large pale soft brown-grey jelly eyes, big white highlights, soft dark upper lash line, no thick black eyeliner, no dark brown iris, no smaller or almond eyes. Wayne's open eye must also come back EXACTLY as in the Prompt 7 picture after any blink: round bright golden-amber, same size and shape. Do NOT freeze Luna completely — a statue Luna fails.
+
+## Update — 1 Dec 2026: ears, makeup, and eyes after a head turn (Prompt 14)
+
+User correction, 1 Dec 2026: **Luna's ears turn different, she doesn't wear makeup, and the eyes changed AGAIN.**
+
+Prompt 14 fixed Luna's forehead fur, but it did NOT fix her ears, makeup, or eyes. At 2.5s, after she turned her head to face Wayne:
+
+- **EARS — automatic fail if they change.** Luna's inner ears must stay exactly as in the Prompt 5 / Prompt 7 picture: bright strawberry-red inside, with a simple white phoenix pattern. NO large orange phoenix bird drawn inside her ear, NO swirly orange pattern, NO floral lace, NO new ear illustration. The model inventing a big phoenix in her ear is a fail.
+- **NO MAKEUP — Luna does not wear makeup.** NO pink eyeshadow, NO thick black eyeliner, NO mascara / long lashes, NO heavy pink blush patches, NO lipstick. Only the soft natural look in the template: a soft dark upper lash line and light rosy blush. Heavy eye makeup is a fail.
+- **EYES — after a head turn, they must stay large, round, chibi eyes.** NO almond-shaped eyes, NO half-lidded / slanted eyes, NO smaller eyes after the turn. Eye colour alone is not enough — shape and size must also stay the same. In Prompt 14 her eyes went almond and half-lidded after the turn, even though the colour stayed pale brown-grey, and that is still a fail.
+
+These three are added to the automatic-fail list: ears changing pattern, Luna wearing makeup, eyes changing shape/size after a head turn or a blink.
