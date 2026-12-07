@@ -167,7 +167,7 @@ All costs below are ESTIMATES. No hotel or restaurant price was live-checked for
 
 **Photo (V1, Luna + Wayne only):** Panel 1 of the connected strip — Luna leaning out of the car window, Wayne once in the back seat, the Mittens ahead. Old Fish is missing — add him in V2.
 
-**Codex storyboard (still only):** [Day 1, Scene S02 — 5-second storyboard](prompts/day1-s02-5-second-storyboard.md) — a three-picture planning sheet with its location, shot notes, timing, and exact image prompt. It is not a video.
+**Codex storyboard (still only):** [Day 1, Scene S02 — 5-second storyboard](prompts/day1-s02-5-second-storyboard.md) — a five-picture planning sheet with its location, shot notes, dialogue, blink timing, and exact image prompt. It is not a video.
 
 **Vlog script, Day 1 — Luna:** "We left Phoenix at half past seven, and by lunch we were looking at the Mittens. They are so much bigger in real life. Wayne fell asleep in the back seat, and Old Fish kept saying 'are we there yet' at every red rock."
 **Wayne:** "I was not asleep. I was resting my one good eye."

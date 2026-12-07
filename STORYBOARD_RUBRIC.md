@@ -1,6 +1,6 @@
 # Storyboard Page Rubric (Supplement to the Project Rubric)
 
-Use this small add-on to review this storyboard page. It works alongside the project's chosen Option B and rules R1–R18 in `RUBRIC.md`; it does not replace them.
+Use this small add-on to review this storyboard page. It works alongside the project's chosen Option B and rules R1–R20 in `RUBRIC.md`; it does not replace them.
 
 ## Review options
 
@@ -25,6 +25,8 @@ Explain any score below 2 in plain words. Only score the criteria that fit the p
 | Matches the request | The page is a still storyboard only, with helpful details inspired by the example page. It does not claim to be a video. |
 | Scene details | The place, shot, timing, and action are stated clearly; unknown real-world details are labeled as unknown. |
 | Exact dialogue | The exact words, speaker, and timing are written down for every line, or the page clearly says the scene is silent by design. The video maker never has to guess. |
+| Gaze during conversation | When Luna and Wayne talk to each other, each faces the other while they speak and listen. |
+| Character blinks | The storyboard shows Luna, Wayne, and Old Fish each blinking at a clear time. Their eyes are open outside their blink and return to the same shape, size, and color afterward. |
 | Prompt usefulness | The exact image-generation prompt is included so the picture can be understood or recreated later. |
 | Character and story continuity | The characters follow the project's character rules, and important visual details match the supplied reference as closely as the generated picture allows. |
 | Honest limits | The page says what is a planning idea, what is fictional, and what the still image cannot prove about a finished video or real location. |
@@ -38,3 +40,4 @@ Do not treat a picture as proof of real travel details or as a finished animatio
 ## Review history
 
 - **2026-11-30 — Quick review:** Stella approved the criteria, including the exact-dialogue check.
+- **2026-12-06 — Awaiting review:** Added checks for facing each other during conversation and for all three characters blinking.

@@ -10,11 +10,14 @@ Updated to Rubric 4.0 on 2026-11-26 evening, at Stella's words: no repeating
 the same scene multiple times, Old Fish can't be luggage, and when one
 person speaks only that person's mouth moves. Rubric 3.0 is kept as
 RUBRIC-3.0.md, and Rubric 2.0 as RUBRIC-2.0.md.
+Updated on 2026-12-06 at Stella's request: Luna and Wayne face each other
+during their conversation, and Luna, Wayne, and Old Fish each blink. Planned
+blinks are allowed while a character listens; the listener's mouth stays shut.
 Use this rubric to score every design, photo, video, and guide page in the
 Luna, Wayne and Old Fish trip project, so designs can be compared fairly.
 Every design scored must also name **one honest weakness**.
 
-The extra rules below (R1–R18) are pass/fail for every design, whichever
+The extra rules below (R1–R20) are pass/fail for every design, whichever
 option you pick.
 
 ## Extra rules — must pass every time
@@ -99,18 +102,24 @@ option you pick.
   video fails. And a new version must LOOK new — if it looks the same
   as the last version, it is not a new version, even if the files are
   different.
-- **R17. A character must not move until it is their turn:** no hands,
-  no mouth, no body movement from a character who is not speaking.
-  When Luna speaks, Wayne and Fish stay completely still — Wayne does
-  not move his hands, and nobody's mouth moves. When Fish speaks, Luna
-  and Wayne stay completely still. When Wayne speaks, Luna and Fish
-  stay completely still. The only person who moves is the person
-  speaking.
+- **R17. Non-speakers stay still, except for planned blinks:** a character
+  who is not speaking keeps their mouth, hands, and body still. The only
+  exception is a blink planned under R19. A listening character's mouth
+  must stay closed during someone else's line.
 - **R18. Write the exact dialogue:** every video prompt or storyboard for
   a video must list the exact words, who says each line, and when it is
   spoken. The video maker must not guess, invent, or change dialogue. If
   a scene is meant to be silent, say clearly that it has no dialogue.
   This carries forward the dialogue requirement added to Rubric 3.0.
+- **R19. All three characters blink:** in a scene/video that shows Luna,
+  Wayne, and Old Fish, each of them blinks naturally at least once. The
+  storyboard or video prompt must show or say when each blink happens.
+  Their eyes stay open outside their blink, and reopen with the same
+  shape, size, and color they had before it.
+- **R20. Luna and Wayne face each other while talking:** during a
+  conversation between Luna and Wayne, the speaker faces the listener and
+  the listener faces the speaker. They must not look away from each other
+  during their exchange.
 
 ---
 
@@ -147,7 +156,9 @@ Check each design against every row. ✅ = yes, ❌ = no.
 | The person on screen is the person speaking (R14) | Partial | Fish's turns use clips made so only Fish's mouth moves — checked in the Day 3 Fish clip: Luna's and Wayne's mouths stay closed across three frames. But in Luna/Wayne/Narrator turns the full-frame clips still move both mouths, because the video maker moves all mouths. The zoomed wrong-mouth is gone. | |
 | Old Fish is heard AND seen speaking; every day has talking (R15) | Partial | Heard: yes — measured in the new video, "100 fish bowls" and "fish-stick conditions" are there at full volume, and every day has talking. Seen: Fish's new clips have him talking with the others' mouths closed, but a still picture cannot prove a mouth moves — Stella to check by watching. The day clips on GitHub are silent moving pictures only; the talking lives in the synced vlog. | |
 | Every turn is a different scene — no duplicated scenes (R16) | Partial | Fish's turns and Luna's Wow are brand-new scenes now. But the other 14 turns still show the day panel (3 times per day). The duplication is smaller, not gone. | |
-| Non-speakers stay completely still until their turn (R17) | Partial | In Luna's Wow video Wayne stands completely still, hands down. In the still turns nobody moves at all — no wrong movement, but the speaker does not move either. Only Luna's Wow turn has true "only the speaker moves". | |
+| Non-speakers stay still except for planned blinks (R17, R19) | Partial | In Luna's Wow video Wayne stands completely still, hands down. In the still turns nobody moves at all — no wrong movement, but the speaker does not move either. Only Luna's Wow turn has true "only the speaker moves". | |
+| All three blink and their eyes return unchanged (R19) | Yes | | |
+| Luna and Wayne face each other while talking (R20) | Yes | | |
 | Old Fish is a cute fish in his bowl (R3) | Yes | | |
 | Luna and Wayne are in the same style (R4) | Yes | | |
 | Works on a phone screen | Yes | | |
@@ -161,7 +172,7 @@ Check each design against every row. ✅ = yes, ❌ = no.
 
 Rubric 2.0 checks whether things are correct. This scorecard checks
 whether the artwork is interesting and feels like a real adventure, not
-just five postcards. Keep all R1–R12 and Option B — this is added on top,
+just five postcards. Keep all R1–R20 and Option B — this is added on top,
 not instead of them.
 
 | Art check | Max | V2 score |
