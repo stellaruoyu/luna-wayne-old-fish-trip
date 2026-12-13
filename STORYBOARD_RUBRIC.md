@@ -1,6 +1,6 @@
 # Storyboard Page Rubric (Supplement to the Project Rubric)
 
-Use this small add-on to review this storyboard page. It works alongside the project's chosen Option B and rules R1–R20 in `RUBRIC.md`; it does not replace them.
+Use this small add-on to review this storyboard page. It works alongside the project's chosen Option B and rules R1–R23 in `RUBRIC.md`; it does not replace them.
 
 ## Review options
 
@@ -23,9 +23,12 @@ Explain any score below 2 in plain words. Only score the criteria that fit the p
 | Criterion | What success looks like |
 |---|---|
 | Matches the request | The page is a still storyboard only, with helpful details inspired by the example page. It does not claim to be a video. |
+| Full 15-second arc | The board covers arriving in the car, stopping, and checking the view within exactly 15 seconds. |
 | Scene details | The place, shot, timing, and action are stated clearly; unknown real-world details are labeled as unknown. |
 | Exact dialogue | The exact words, speaker, and timing are written down for every line, or the page clearly says the scene is silent by design. The video maker never has to guess. |
-| Gaze during conversation | When Luna and Wayne talk to each other, each faces the other while they speak and listen. |
+| Gaze during conversation | Listeners face the current speaker. When Luna and Wayne speak to each other, they face one another. |
+| Every character speaks | Luna, Wayne, and Old Fish each have at least one timed line. |
+| Dialogue flows | Each line responds to the line before it or clearly continues the same scene; there are no unexplained jumps. |
 | Character blinks | The storyboard shows Luna, Wayne, and Old Fish each blinking at a clear time. Their eyes are open outside their blink and return to the same shape, size, and color afterward. |
 | Prompt usefulness | The exact image-generation prompt is included so the picture can be understood or recreated later. |
 | Character and story continuity | The characters follow the project's character rules, and important visual details match the supplied reference as closely as the generated picture allows. |
@@ -41,3 +44,4 @@ Do not treat a picture as proof of real travel details or as a finished animatio
 
 - **2026-11-30 — Quick review:** Stella approved the criteria, including the exact-dialogue check.
 - **2026-12-06 — Awaiting review:** Added checks for facing each other during conversation and for all three characters blinking.
+- **2026-12-12 — Awaiting review:** Added checks for the full 15-second car-arrival-view arc, every character speaking, and dialogue flow.

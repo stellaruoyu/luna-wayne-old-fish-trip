@@ -11,11 +11,13 @@ exact dialogue, speaker, and timing so the video maker does not have to guess.
 Updated on 2026-12-06 at Stella's request: Luna and Wayne face each other
 during their conversation, and all three characters blink. Planned blinks
 are allowed while a character listens; the listener's mouth stays shut.
+Updated on 2026-12-12 for the full 15-second Day 1 short: all three speak,
+listeners face the speaker, and each line connects sensibly to the last.
 Use this rubric to score every design, photo, video, and guide page in the
 Luna, Wayne and Old Fish trip project, so designs can be compared fairly.
 Every design scored must also name **one honest weakness**.
 
-The extra rules below (R1–R12) are pass/fail for every design, whichever
+The extra rules below (R1–R15) are pass/fail for every design, whichever
 option you pick.
 
 ## Extra rules — must pass every time
@@ -75,6 +77,16 @@ option you pick.
   conversation between Luna and Wayne, the speaker faces the listener and
   the listener faces the speaker. They must not look away from each other
   during their exchange.
+- **R13. Listeners turn to the speaker:** when Luna, Wayne, or Old Fish is
+  speaking, the other characters turn their faces or eyes toward that
+  speaker. The storyboard or prompt must show who is listening to each line.
+- **R14. All three speak in a 15-second trio short:** when a 15-second
+  scene features Luna, Wayne, and Old Fish as its speaking cast, each must
+  have at least one timed spoken line.
+- **R15. Dialogue connects from line to line:** each line must make sense
+  after the line before it or clearly move the same scene forward. Do not
+  jump to an unrelated feeling or topic without a reason (for example,
+  saying “Uh oh” and then “Celebrate” with no explanation).
 
 ---
 
@@ -107,6 +119,9 @@ Check each design against every row. ✅ = yes, ❌ = no.
 | Exact words, speaker, and timing are written down (R10) | Yes | | |
 | Luna, Wayne, and Old Fish each blink (R11) | Yes | | |
 | Luna and Wayne face each other while talking (R12) | Yes | | |
+| Listeners face the speaker during every line (R13) | Yes | | |
+| Every character speaks in the 15-second trio scene (R14) | Yes | | |
+| Dialogue follows a sensible order (R15) | Yes | | |
 | Old Fish is a cute fish in his bowl (R3) | Yes | | |
 | Luna and Wayne are in the same style (R4) | Yes | | |
 | Works on a phone screen | Yes | | |
@@ -120,7 +135,7 @@ Check each design against every row. ✅ = yes, ❌ = no.
 
 Rubric 2.0 checks whether things are correct. This scorecard checks
 whether the artwork is interesting and feels like a real adventure, not
-just five postcards. Keep all R1–R12 and Option B — this is added on top,
+just five postcards. Keep all R1–R15 and Option B — this is added on top,
 not instead of them.
 
 | Art check | Max | V2 score |

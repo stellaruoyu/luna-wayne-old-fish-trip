@@ -169,6 +169,8 @@ All costs below are ESTIMATES. No hotel or restaurant price was live-checked for
 
 **Codex storyboard (still only):** [Day 1, Scene S02 — 5-second storyboard](prompts/day1-s02-5-second-storyboard.md) — a five-picture planning sheet with its location, shot notes, dialogue, blink timing, and exact image prompt. It is not a video.
 
+**Codex storyboard (still only):** [Day 1 — 15-second arrival storyboard](prompts/day1-15-second-storyboard.md) — the car arrives at Monument Valley, the friends check the view, and all three speak, blink, and turn toward the current speaker. The lines connect in order, with a little joke about the bumpy ride. It is not a video.
+
 **Vlog script, Day 1 — Luna:** "We left Phoenix at half past seven, and by lunch we were looking at the Mittens. They are so much bigger in real life. Wayne fell asleep in the back seat, and Old Fish kept saying 'are we there yet' at every red rock."
 **Wayne:** "I was not asleep. I was resting my one good eye."
 **Journal, Day 1:** First day, longest drive. Monument Valley felt like another planet — flat desert, then three huge rocks standing alone. Forrest Gump Point was just a road, but the photo is the best one so far. Moab at night, tired, full, ready for sunrise tomorrow at 6:40am.
