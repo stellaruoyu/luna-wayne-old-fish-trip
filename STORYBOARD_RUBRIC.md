@@ -1,6 +1,6 @@
 # Storyboard Page Rubric (Supplement to the Project Rubric)
 
-Use this small add-on to review this storyboard page. It works alongside the project's chosen Option B and rules R1–R23 in `RUBRIC.md`; it does not replace them.
+Use this small add-on to review this storyboard page. It works alongside the project's chosen Option B and rules R1–R24 in `RUBRIC.md`.
 
 ## Review options
 
@@ -24,6 +24,7 @@ Explain any score below 2 in plain words. Only score the criteria that fit the p
 |---|---|
 | Matches the request | The page is a still storyboard only, with helpful details inspired by the example page. It does not claim to be a video. |
 | Full 15-second arc | The board covers arriving in the car, stopping, and checking the view within exactly 15 seconds. |
+| Watching the view | The scenery is visible and the characters turn to notice it. They can walk to a safe viewing spot after the car stops or watch from inside. Old Fish stays safely in his bowl. |
 | Scene details | The place, shot, timing, and action are stated clearly; unknown real-world details are labeled as unknown. |
 | Exact dialogue | The exact words, speaker, and timing are written down for every line, or the page clearly says the scene is silent by design. The video maker never has to guess. |
 | Gaze during conversation | Listeners face the current speaker. When Luna and Wayne speak to each other, they face one another. |
@@ -45,3 +46,4 @@ Do not treat a picture as proof of real travel details or as a finished animatio
 - **2026-11-30 — Quick review:** Stella approved the criteria, including the exact-dialogue check.
 - **2026-12-06 — Awaiting review:** Added checks for facing each other during conversation and for all three characters blinking.
 - **2026-12-12 — Awaiting review:** Added checks for the full 15-second car-arrival-view arc, every character speaking, and dialogue flow.
+- **2026-12-17 — Added at Stella's request:** Check that the characters watch the scenery. Walking to a viewing spot is an option. Stella said the dialogue is okay.
