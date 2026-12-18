@@ -47,3 +47,4 @@ Do not treat a picture as proof of real travel details or as a finished animatio
 - **2026-12-06 — Awaiting review:** Added checks for facing each other during conversation and for all three characters blinking.
 - **2026-12-12 — Awaiting review:** Added checks for the full 15-second car-arrival-view arc, every character speaking, and dialogue flow.
 - **2026-12-17 — Added at Stella's request:** Check that the characters watch the scenery. Walking to a viewing spot is an option. Stella said the dialogue is okay.
+- **2026-12-17 — Quick review:** Stella approved the updated storyboard checks.
