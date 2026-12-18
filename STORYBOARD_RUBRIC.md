@@ -32,7 +32,7 @@ Explain any score below 2 in plain words. Only score the criteria that fit the p
 | Dialogue flows | Each line responds to the line before it or clearly continues the same scene; there are no unexplained jumps. |
 | Character blinks | The storyboard shows Luna, Wayne, and Old Fish each blinking at a clear time. Their eyes are open outside their blink and return to the same shape, size, and color afterward. |
 | Prompt usefulness | The exact image-generation prompt is included so the picture can be understood or recreated later. |
-| Character and story continuity | The characters follow the project's character rules, and important visual details match the supplied reference as closely as the generated picture allows. |
+| Character and story continuity | The characters follow the project's character rules. The drawing style, outlines, shading and character proportions match the approved earlier storyboard as closely as possible. |
 | Honest limits | The page says what is a planning idea, what is fictional, and what the still image cannot prove about a finished video or real location. |
 | Easy to understand | A teenager who is new to coding and filmmaking can follow the headings, table, and explanations. |
 | Easy to maintain | The image and page use clear filenames and relative links that continue to work when copied into the project. |
