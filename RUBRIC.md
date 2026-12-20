@@ -20,7 +20,7 @@ Use this rubric to score every design, photo, video, and guide page in the
 Luna, Wayne and Old Fish trip project, so designs can be compared fairly.
 Every design scored must also name **one honest weakness**.
 
-The extra rules below (R1–R24) are pass/fail for every design, whichever
+The extra rules below (R1–R25) are pass/fail for every design, whichever
 option you pick.
 
 ## Extra rules — must pass every time
@@ -140,6 +140,10 @@ option you pick.
   Fish's bowl, and keep Wayne's paws on the wheel and eye on the road
   while driving. Once parked, they unbuckle, get out, and walk to the
   viewing spot. Wayne carries Fish's bowl securely.
+- **R25. Keep the characters chibi:** use oversized round heads, small
+  bodies and short paws. Preserve the character cards' colors and markings,
+  including Luna's drooping ears, Wayne's one eyepatch and Fish's tiny gear.
+  Use soft shading and clean outlines throughout.
 
 ---
 
@@ -183,6 +187,7 @@ Check each design against every row. ✅ = yes, ❌ = no.
 | Every character speaks in the 15-second trio scene (R22) | Yes | | |
 | Dialogue follows a sensible order (R23) | Yes | | |
 | Characters notice and watch the scenery (R24) | Yes | | |
+| Characters keep their chibi proportions and markings (R25) | Yes | | |
 | Old Fish is a cute fish in his bowl (R3) | Yes | | |
 | Luna and Wayne are in the same style (R4) | Yes | | |
 | Works on a phone screen | Yes | | |
@@ -196,7 +201,7 @@ Check each design against every row. ✅ = yes, ❌ = no.
 
 Rubric 2.0 checks whether things are correct. This scorecard checks
 whether the artwork is interesting and feels like a real adventure, not
-just five postcards. Keep all R1–R24 and Option B — this is added on top,
+just five postcards. Keep all R1–R25 and Option B — this is added on top,
 not instead of them.
 
 | Art check | Max | V2 score |

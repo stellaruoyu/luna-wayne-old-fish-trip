@@ -198,6 +198,8 @@ All costs below are ESTIMATES. No hotel or restaurant price was live-checked for
 **Wayne:** "I stayed on the rock. Good view, no walking."
 **Journal, Day 2:** Best day so far. Sunrise under Mesa Arch, then all day in Arches. Delicate Arch is smaller than I thought from photos, and bigger than I thought when you stand under it. Feet hurt, in a good way.
 
+**Codex storyboard:** [Day 2 — 15-second chibi storyboard](prompts/day2-15-second-chibi-storyboard.md) follows the stops from sunrise to sunset, with timed dialogue and blinks.
+
 ---
 
 ## Day 3 — Monday Dec 22, 2025: Moab → Capitol Reef → Scenic Byway 12 → Bryce
