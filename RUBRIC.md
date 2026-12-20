@@ -136,10 +136,10 @@ option you pick.
 - **R24. Show the characters watching the view:** in a scenery scene, show
   what the characters notice and how they look toward it. They may walk
   to a safe viewing spot after leaving the stopped car, or watch from
-  inside. For the Day 1 car storyboard, everyone stays inside with windows
-  closed. Seatbelt Luna and Wayne, secure Fish's bowl, and keep Wayne's
-  paws on the wheel and eye on the road while driving. Show the view
-  through the windows.
+  inside. For the Day 1 storyboard, seatbelt Luna and Wayne, secure
+  Fish's bowl, and keep Wayne's paws on the wheel and eye on the road
+  while driving. Once parked, they unbuckle, get out, and walk to the
+  viewing spot. Wayne carries Fish's bowl securely.
 
 ---
 

@@ -90,9 +90,9 @@ option you pick.
   what they notice and how they look toward it. They may walk to a safe
   viewing spot after leaving the stopped car, or watch from inside. Keep
   the scenery visible and keep Old Fish safely in his bowl. For the Day 1
-  car storyboard, everyone stays inside with windows closed. Seatbelt Luna
-  and Wayne, secure Fish's bowl, and keep Wayne's paws on the wheel and
-  eye on the road while driving.
+  car storyboard, seatbelt Luna and Wayne, secure Fish's bowl, and keep
+  Wayne's paws on the wheel and eye on the road while driving. Once
+  parked, they get out and walk to the view. Wayne carries Fish's bowl.
 
 ---
 
