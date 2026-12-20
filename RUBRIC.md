@@ -140,10 +140,10 @@ option you pick.
   Fish's bowl, and keep Wayne's paws on the wheel and eye on the road
   while driving. Once parked, they unbuckle, get out, and walk to the
   viewing spot. Wayne carries Fish's bowl securely.
-- **R25. Keep the characters chibi:** use oversized round heads, small
-  bodies and short paws. Preserve the character cards' colors and markings,
-  including Luna's drooping ears, Wayne's one eyepatch and Fish's tiny gear.
-  Use soft shading and clean outlines throughout.
+- **R25. Keep the earlier chibi size:** match the head-to-body proportions
+  and the size of the characters in the Day 1 storyboard. Use rounded
+  features, soft shading and clean outlines. Keep faces large enough to
+  read their expressions. Preserve the character cards' colors and markings.
 
 ---
 
@@ -187,7 +187,7 @@ Check each design against every row. ✅ = yes, ❌ = no.
 | Every character speaks in the 15-second trio scene (R22) | Yes | | |
 | Dialogue follows a sensible order (R23) | Yes | | |
 | Characters notice and watch the scenery (R24) | Yes | | |
-| Characters keep their chibi proportions and markings (R25) | Yes | | |
+| Chibi characters match Day 1 proportions and size (R25) | Yes | | |
 | Old Fish is a cute fish in his bowl (R3) | Yes | | |
 | Luna and Wayne are in the same style (R4) | Yes | | |
 | Works on a phone screen | Yes | | |

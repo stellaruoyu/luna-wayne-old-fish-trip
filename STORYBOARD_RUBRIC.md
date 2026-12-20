@@ -25,7 +25,7 @@ Explain any score below 2 in plain words. Only score the criteria that fit the p
 | Matches the request | The page is a still storyboard only, with helpful details inspired by the example page. It does not claim to be a video. |
 | Full 15-second arc | The board covers the planned scene within 15 seconds. Day 1 includes the car arrival and view. Day 2 uses a sequence of stops. |
 | Day 2 scene order | Mesa Arch at sunrise comes before the Windows, Double Arch, Balanced Rock and Delicate Arch at sunset. The page explains the jumps between stops. |
-| Chibi style | All three have large round heads and small bodies. Their colors, markings and shapes match the character cards. |
+| Chibi style | All three match the earlier Day 1 head-to-body proportions and size in the picture. Faces are easy to see. Colors and markings match the character cards. |
 | Watching the view | Luna and Wayne wear seatbelts and Fish's bowl is secured while the car moves. Wayne watches the road with paws on the wheel until parked. Then everyone gets out, walks to the viewing spot, and looks at the rocks. Wayne carries Fish securely. |
 | Scene details | The place, shot, timing, and action are stated clearly; unknown real-world details are labeled as unknown. |
 | Exact dialogue | The exact words, speaker, and timing are written down for every line, or the page clearly says the scene is silent by design. The video maker never has to guess. |
