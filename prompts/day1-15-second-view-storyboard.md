@@ -1,52 +1,46 @@
-# Day 1 — 15-second storyboard at the overlook
+# Day 1 — 15-second storyboard inside the car
 
-A still storyboard by Codex. The friends arrive by car, walk to a safe viewing spot, and watch the red rocks. The dialogue is the version Stella said was okay.
+A still storyboard by Codex. Wayne drives to the Monument Valley overlook. Luna rides in the passenger seat and Old Fish rides in his secured bowl in the back. Everyone stays inside the car for all 15 seconds.
 
-![Nine storyboard panels from arrival to watching the view](../images/day1-15-second-view-storyboard.png)
+![Nine panels showing the friends inside the car](../images/day1-15-second-view-storyboard.png)
 
 ## Scene plan
 
-The exact overlook is unspecified. The walk is a fictional scene choice. The car is parked before anyone steps out. Wayne carries Old Fish securely in his bowl. The friends stay on the path behind the railing.
+The exact overlook is unspecified. The scene is fictional. Windows stay closed. Luna and Wayne wear seatbelts. Old Fish's bowl sits in a padded, secured holder. Wayne keeps his paws on the wheel and his eye on the road while driving. The car is fully parked by 3.6 seconds. Everyone can turn toward the speaker after parking.
 
 ## Dialogue and actions
 
 | Time | Speaker and voice | Exact dialogue | Action |
 |---|---|---|---|
-| 0.0–3.6s | Luna — Paloma | “Look at those huge rocks! Wayne, were you napping?” | The car arrives. Luna spots the rocks and turns toward Wayne. Wayne and Fish look at her. Luna blinks at 1.8s. |
-| 3.6–8.2s | Wayne — Miles | “I was not asleep. I was resting my one good eye.” | The car is parked. They step out and start along the path. Luna and Wayne face each other during the reply. Wayne blinks at 6.0s. |
-| 8.2–11.8s | Old Fish — Caitlin | “I counted the bumps. My bowl needs a vacation!” | Wayne carries the bowl. Luna and Wayne turn toward Fish. Fish blinks at 10.0s. |
-| 11.8–15.0s | Luna — Paloma | “Let's count rocks instead: one, two, three!” | Luna gestures toward the rocks. Wayne and Fish face Luna. At 15.0s everyone looks out at the view. |
+| 0.0–3.6s | Luna — Paloma | “Look at those huge rocks! Wayne, were you napping?” | Luna spots the rocks through the closed window and blinks at 1.8s. Wayne keeps his eye on the road. Fish stays secured. |
+| 3.6–8.2s | Wayne — Miles | “I was not asleep. I was resting my one good eye.” | The car is parked. Wayne turns toward Luna and blinks at 6.0s. Luna faces him. |
+| 8.2–11.8s | Old Fish — Caitlin | “I counted the bumps. My bowl needs a vacation!” | Luna and Wayne turn toward Fish. Fish blinks at 10.0s. |
+| 11.8–15.0s | Luna — Paloma | “Let's count rocks instead: one, two, three!” | Luna points toward the view from inside. Wayne and Fish face Luna. At 15.0s all three look toward the rocks. |
 
-Only the speaker's mouth moves. Listeners keep their mouths closed and turn toward the speaker. Each character's eyes reopen with the same shape, size, and color. The joke about the bumpy ride leads into counting the rocks.
+Only the speaker's mouth moves. Listeners keep their mouths closed. Eyes reopen with the same shape, size and color. The driver's attention stays on the road until the car is parked.
 
 ## Picture guide
 
-| Time | What to look for |
+| Time | Planned moment |
 |---|---|
-| 0.0s | Car arriving, Luna speaking |
-| 1.8s | Luna blinking |
-| 3.6s | Car parked, friends stepping out, Wayne speaking |
-| 6.0s | Wayne blinking during his reply |
-| 8.2s | Friends on the path, Fish speaking from the bowl |
-| 10.0s | Fish blinking |
-| 11.8s | Luna starts counting and points toward the view |
-| 13.5s | Friends listen to Luna |
-| 15.0s | Everyone looks toward the red rocks |
+| 0.0s | Arriving, everyone seated inside |
+| 1.8s | Luna blinks while speaking |
+| 3.6s | Parked, Wayne replies |
+| 6.0s | Wayne blinks |
+| 8.2s | Fish speaks from his holder |
+| 10.0s | Fish blinks |
+| 11.8s | Luna starts counting |
+| 13.5s | Wayne and Fish listen to Luna |
+| 15.0s | Everyone looks out at the view |
 
 ## Image prompt
 
-The following prompt was used with the earlier car storyboard and the three character cards as references.
+The reference pictures were the original 5-second storyboard for style and the previous 15-second storyboard for scene timing.
 
-> Create a beautiful new still storyboard contact sheet for a 15-second children's watercolor storybook short, landscape image, clean 3 by 3 grid of nine panels with thin borders and readable time labels only. Reference 1 is the previous car scene for watercolor style, car and red Monument Valley scenery. References 2, 3, 4 are the exact character design cards for Luna, Wayne, Old Fish respectively, ignore their text and layouts. Preserve their identities and proportions. Story: 0.0s car arrives at a safe scenic parking overlook, Luna notices huge red rocks through window; 1.8s Luna blinks while speaking, Wayne and Fish look at her; 3.6s car parked, friends stepping out onto safe walking path, Wayne replies looking at Luna; 6.0s Wayne blinks his visible golden eye while replying, Luna faces him, Wayne faces her, Fish is safely in a clear bowl carried by Wayne; 8.2s wide shot the friends walking a short safe path toward the viewpoint, Old Fish starts speaking from bowl, Luna and Wayne turn toward him; 10.0s Old Fish blinks his two eyes as he speaks, friends look at him; 11.8s Luna starts counting the huge rocks, Wayne and Fish face her, view visible; 13.5s friends stop at viewing spot, Luna still speaking and gesturing toward rocks, listeners face her; 15.0s all mouths closed and eyes open, all three look out at the magnificent red rock formations together. Compose with generous scenery and distinct camera angles, close enough to see faces and blinks. Only speaker has open mouth during their line, listeners have closed mouths and turn toward speaker. Dialogue for context only, do not print dialogue: Luna 'Look at those huge rocks! Wayne, were you napping?' Wayne 'I was not asleep. I was resting my one good eye.' Old Fish 'I counted the bumps. My bowl needs a vacation!' Luna 'Let's count rocks instead: one, two, three!' Each blinks once and eyes reopen unchanged. Luna is silver grey with drooping ears, bright strawberry red inner ears with white phoenix patterns, large round pale brown grey eyes and dark hematite pendant, no makeup. Wayne is white chubby cat with exactly one brown eyepatch on image-left when front facing, bright golden other eye, red scarf and gold back swirl. Old Fish is round silver blue robot fish in clear bowl, two dark round eyes and exactly one tiny brass gear. Warm red scarves, coherent watercolor storybook art. No speech bubbles, no captions except time labels exactly 0.0s, 1.8s, 3.6s, 6.0s, 8.2s, 10.0s, 11.8s, 13.5s, 15.0s in reading order. No other characters, no watermark.
+> Create the corrected 15-second storyboard as one 3-by-3 grid with nine wide panels, thin borders and time labels only. Reference 1 is the original approved drawing style, match its smooth clean outlines, soft shading, character faces, proportions and warm colors closely. Reference 2 is the recent storyboard for timing and scenery only. CRITICAL change in every panel: everyone stays completely INSIDE the car with windows CLOSED, no head, paw, ear or body outside, no walking or exterior scenes. Wayne is the driver in the FRONT LEFT seat behind a visible steering wheel. Show his paws on the wheel and his one visible golden eye looking at the road while the car moves. Luna sits safely in the front passenger seat with seatbelt, paws inside, watching Monument Valley through the closed side window. Old Fish is in his clear bowl secured in a padded holder on the rear seat, visible in a wide interior view. All wear seatbelts where applicable. Car approaches a safe overlook at 0.0s; Luna speaks and blinks at 1.8s. At 3.6s the car is fully parked, Wayne speaks looking at Luna, his paws resting on wheel. At 6.0s Wayne blinks his visible eye. At 8.2s Old Fish speaks, both turn toward him, parked; at 10.0s Fish blinks. At 11.8s Luna speaks and points through the closed window toward the red rocks, at 13.5s listeners look toward Luna, at 15.0s all three look out at the view, mouths closed. Only the current speaker's mouth opens, listeners' mouths closed. No movement outside car. Keep car interior spatially consistent, steering wheel always on driver's side, no extra characters. Luna silver grey with long drooping ears red inner ears white phoenix markings dark pendant and red scarf. Wayne chubby white cat one brown eyepatch on image left when facing camera, one bright golden eye, red scarf and gold back swirl. Fish round silver blue robot with two dark eyes and one tiny brass gear. No captions except labels in order 0.0s, 1.8s, 3.6s, 6.0s, 8.2s, 10.0s, 11.8s, 13.5s, 15.0s. Dialogue is context only, do not print: Luna 'Look at those huge rocks! Wayne, were you napping?' Wayne 'I was not asleep. I was resting my one good eye.' Fish 'I counted the bumps. My bowl needs a vacation!' Luna 'Let's count rocks instead: one, two, three!'
 
-## Style restoration
+## Picture review
 
-The picture was restyled using the earlier 5-second storyboard as the style reference. The nine scene times and dialogue stay the same. The edit prompt follows.
+The picture shows the seats, steering wheel, secured bowl and three blink moments. Some faces still look toward each other in the final panel. The action table specifies the final look toward the view and the driver's attention while moving. A still picture cannot verify movement over time.
 
-> Restyle the FIRST image to match the art style of the SECOND image exactly. The second image is the original approved style reference and has priority for all rendering and character design. Preserve the first image's nine panel 3 by 3 layout, time labels and scene sequence (car arrives, friends walk to the overlook, talk, then watch the view). Keep the walking scenes and red rock scenery. Change the drawing/rendering to match the second reference: smooth softly shaded polished chibi storybook illustration, clean fine dark outlines, smooth solid soft color surfaces, warm gentle light, crisp expressive large eyes, soft rounded fur shapes, smooth gradients on faces and car, clean warm desert colors. Match the exact original character faces, proportions, eye shapes, fur tufts, scarves, pendant, eyepatch and fish bowl from the second reference. Avoid visible paper texture, rough watercolor grain, sketchy outlines, crosshatching and painterly texture. Do not redesign characters. Luna has drooping silver grey ears with red and white phoenix pattern and a dark pendant, Wayne has one brown eyepatch on image-left when facing camera and a bright golden eye, Old Fish is a round silver blue robot fish with two dark eyes and a tiny brass gear in his bowl. Only speaker's mouth open, listeners closed, turn toward speaker. Show Luna blinking at 1.8s, Wayne blinking at 6.0s, Fish blinking at 10.0s. At 15.0s all look out toward the scenery with mouths closed. Labels in order 0.0s, 1.8s, 3.6s, 6.0s, 8.2s, 10.0s, 11.8s, 13.5s, 15.0s. No other text or speech bubbles.
-
-## Review
-
-Stella approved the added rubric checks on 2026-12-17. The picture shows the arrival, walk, view and three blink moments. Some mouths appear open in panels where the character is listening. The final panel also does not show every face looking at the rocks. Follow the action table when making a video. A still picture cannot prove that mouths, gaze or blinks move correctly over time.
-
-[Storyboard rubric](../STORYBOARD_RUBRIC.md) · [Trip rubric](../RUBRIC.md) · [Earlier car-only plan](./day1-15-second-storyboard.md)
+[Storyboard rubric](../STORYBOARD_RUBRIC.md) · [Trip rubric](../RUBRIC.md)

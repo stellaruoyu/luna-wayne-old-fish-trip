@@ -73,13 +73,12 @@ option you pick.
   storyboard or video prompt must show or say when each blink happens.
   Their eyes stay open outside their blink, and reopen with the same
   shape, size, and color they had before it.
-- **R12. Luna and Wayne face each other while talking:** during a
-  conversation between Luna and Wayne, the speaker faces the listener and
-  the listener faces the speaker. They must not look away from each other
-  during their exchange.
+- **R12. Luna and Wayne face each other while talking:** face each other
+  when safe. A driver watches the road until the car is parked.
 - **R13. Listeners turn to the speaker:** when Luna, Wayne, or Old Fish is
   speaking, the other characters turn their faces or eyes toward that
-  speaker. The storyboard or prompt must show who is listening to each line.
+  speaker when safe. A driver watches the road until parked. Show who
+  listens to each line in the storyboard or prompt.
 - **R14. All three speak in a 15-second trio short:** when a 15-second
   scene features Luna, Wayne, and Old Fish as its speaking cast, each must
   have at least one timed spoken line.
@@ -90,7 +89,10 @@ option you pick.
 - **R16. Show the characters watching the view:** in a scenery scene, show
   what they notice and how they look toward it. They may walk to a safe
   viewing spot after leaving the stopped car, or watch from inside. Keep
-  the scenery visible and keep Old Fish safely in his bowl.
+  the scenery visible and keep Old Fish safely in his bowl. For the Day 1
+  car storyboard, everyone stays inside with windows closed. Seatbelt Luna
+  and Wayne, secure Fish's bowl, and keep Wayne's paws on the wheel and
+  eye on the road while driving.
 
 ---
 

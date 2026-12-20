@@ -24,10 +24,10 @@ Explain any score below 2 in plain words. Only score the criteria that fit the p
 |---|---|
 | Matches the request | The page is a still storyboard only, with helpful details inspired by the example page. It does not claim to be a video. |
 | Full 15-second arc | The board covers arriving in the car, stopping, and checking the view within exactly 15 seconds. |
-| Watching the view | The scenery is visible and the characters turn to notice it. They can walk to a safe viewing spot after the car stops or watch from inside. Old Fish stays safely in his bowl. |
+| Watching the view | The scenery is visible through the windows. In the Day 1 car scene everyone stays inside, Luna and Wayne wear seatbelts, and Fish's bowl is secured. Wayne watches the road with paws on the wheel until parked. |
 | Scene details | The place, shot, timing, and action are stated clearly; unknown real-world details are labeled as unknown. |
 | Exact dialogue | The exact words, speaker, and timing are written down for every line, or the page clearly says the scene is silent by design. The video maker never has to guess. |
-| Gaze during conversation | Listeners face the current speaker. When Luna and Wayne speak to each other, they face one another. |
+| Gaze during conversation | Listeners face the speaker when safe. The driver watches the road until parked. Luna and Wayne face each other when parked. |
 | Every character speaks | Luna, Wayne, and Old Fish each have at least one timed line. |
 | Dialogue flows | Each line responds to the line before it or clearly continues the same scene; there are no unexplained jumps. |
 | Character blinks | The storyboard shows Luna, Wayne, and Old Fish each blinking at a clear time. Their eyes are open outside their blink and return to the same shape, size, and color afterward. |

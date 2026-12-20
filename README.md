@@ -171,7 +171,7 @@ All costs below are ESTIMATES. No hotel or restaurant price was live-checked for
 
 **Codex storyboard (still only):** [Day 1 — 15-second arrival storyboard](prompts/day1-15-second-storyboard.md) — the car arrives at Monument Valley, the friends check the view, and all three speak, blink, and turn toward the current speaker. The lines connect in order, with a little joke about the bumpy ride. It is not a video.
 
-**New Codex storyboard:** [Day 1 — walking to the view](prompts/day1-15-second-view-storyboard.md) — nine pictures, timed dialogue, and a walk to the overlook.
+**New Codex storyboard:** [Day 1 — inside the car](prompts/day1-15-second-view-storyboard.md) — nine pictures and timed dialogue. Wayne drives and everyone stays inside to watch the view.
 
 **Vlog script, Day 1 — Luna:** "We left Phoenix at half past seven, and by lunch we were looking at the Mittens. They are so much bigger in real life. Wayne fell asleep in the back seat, and Old Fish kept saying 'are we there yet' at every red rock."
 **Wayne:** "I was not asleep. I was resting my one good eye."
