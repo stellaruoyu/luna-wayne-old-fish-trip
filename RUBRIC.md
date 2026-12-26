@@ -145,11 +145,13 @@ option you pick.
   features, soft shading and clean outlines. Keep faces large enough to
   read their expressions. Preserve the character cards' colors and markings.
 - **R26. Keep the same character designs across shots:** Luna's long ears
-  hang down beside her face with red and white inner patterns. Wayne has
+  fold down beside her face, with tips below her chin and red and white
+  inner patterns. Wayne has
   one brown patch on his right eye and a golden left eye, with the gold
-  swirl on his back only. Old Fish stays a round silver-blue fish with
-  fins, a tail and one tiny gear inside his bowl. He never grows arms,
-  hands, legs or feet. Rocks and arches have no faces.
+  swirl on his back only. Old Fish has a fish-shaped body, side fins,
+  a tail and one tiny gear inside his bowl. Wayne holds the same single
+  bowl throughout. Fish never grows arms, hands, legs or feet. Rocks and
+  arches have no faces.
 
 ---
 
@@ -197,6 +199,7 @@ Check each design against every row. ✅ = yes, ❌ = no.
 | Luna's ears hang down in every shot (R26) | Yes | | |
 | Wayne's patch stays on the same eye and his face stays white (R26) | Yes | | |
 | Old Fish remains a fish in his bowl, with no limbs (R26) | Yes | | |
+| Wayne holds one bowl, with no duplicate bowl (R26) | Yes | | |
 | Rocks and arches have no faces (R26) | Yes | | |
 | Old Fish is a cute fish in his bowl (R3) | Yes | | |
 | Luna and Wayne are in the same style (R4) | Yes | | |
