@@ -142,14 +142,16 @@ option you pick.
   viewing spot. Wayne carries Fish's bowl securely.
 - **R25. Keep the earlier chibi size:** match the head-to-body proportions
   and the size of the characters in the Day 1 storyboard. Use rounded
-  features, soft shading and clean outlines. Keep faces large enough to
+  features, smooth warm shading and clean fine outlines. Keep faces large enough to
   read their expressions. Preserve the character cards' colors and markings.
 - **R26. Keep the same character designs across shots:** Luna's long ears
   fold down beside her face, with tips below her chin and red and white
   inner patterns. Wayne has
   one brown patch on his right eye and a golden left eye, with the gold
-  swirl on his back only. Old Fish has a fish-shaped body, side fins,
-  a tail and one tiny gear inside his bowl. Wayne holds the same single
+  swirl on his back only. In a front view, his patch is on the viewer's
+  left and his golden eye on the right. Old Fish swims horizontally,
+  belly down, with his tail level with his head. He has side fins and one
+  tiny gear near his tail inside his bowl. Wayne holds the same single
   bowl throughout. Fish never grows arms, hands, legs or feet. Rocks and
   arches have no faces.
 
