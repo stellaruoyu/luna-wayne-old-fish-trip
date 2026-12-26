@@ -20,7 +20,7 @@ Use this rubric to score every design, photo, video, and guide page in the
 Luna, Wayne and Old Fish trip project, so designs can be compared fairly.
 Every design scored must also name **one honest weakness**.
 
-The extra rules below (R1–R25) are pass/fail for every design, whichever
+The extra rules below (R1–R26) are pass/fail for every design, whichever
 option you pick.
 
 ## Extra rules — must pass every time
@@ -144,6 +144,12 @@ option you pick.
   and the size of the characters in the Day 1 storyboard. Use rounded
   features, soft shading and clean outlines. Keep faces large enough to
   read their expressions. Preserve the character cards' colors and markings.
+- **R26. Keep the same character designs across shots:** Luna's long ears
+  hang down beside her face with red and white inner patterns. Wayne has
+  one brown patch on his right eye and a golden left eye, with the gold
+  swirl on his back only. Old Fish stays a round silver-blue fish with
+  fins, a tail and one tiny gear inside his bowl. He never grows arms,
+  hands, legs or feet. Rocks and arches have no faces.
 
 ---
 
@@ -188,6 +194,10 @@ Check each design against every row. ✅ = yes, ❌ = no.
 | Dialogue follows a sensible order (R23) | Yes | | |
 | Characters notice and watch the scenery (R24) | Yes | | |
 | Chibi characters match Day 1 proportions and size (R25) | Yes | | |
+| Luna's ears hang down in every shot (R26) | Yes | | |
+| Wayne's patch stays on the same eye and his face stays white (R26) | Yes | | |
+| Old Fish remains a fish in his bowl, with no limbs (R26) | Yes | | |
+| Rocks and arches have no faces (R26) | Yes | | |
 | Old Fish is a cute fish in his bowl (R3) | Yes | | |
 | Luna and Wayne are in the same style (R4) | Yes | | |
 | Works on a phone screen | Yes | | |
@@ -201,7 +211,7 @@ Check each design against every row. ✅ = yes, ❌ = no.
 
 Rubric 2.0 checks whether things are correct. This scorecard checks
 whether the artwork is interesting and feels like a real adventure, not
-just five postcards. Keep all R1–R25 and Option B — this is added on top,
+just five postcards. Keep all R1–R26 and Option B — this is added on top,
 not instead of them.
 
 | Art check | Max | V2 score |
